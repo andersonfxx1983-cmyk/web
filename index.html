@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090414">
+<meta name="description" content="Reserva servicios tecnológicos profesionales con POLAR MODS. Formateo, sistemas operativos, mantenimiento, ciberseguridad, desarrollo y más.">
+<title>POLAR MODS | Reservar servicio tecnológico</title>
+<style>
+:root{
+  --bg:#080312;--panel:#100822;--panel2:#160b2b;--purple:#a100ff;--violet:#7625ff;
+  --pink:#ed35ff;--cyan:#64eaff;--white:#f8f4ff;--muted:#b9a9d2;--line:rgba(188,91,255,.27);
+  --green:#20e878;--shadow:0 0 28px rgba(157,35,255,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Segoe UI,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:
+ radial-gradient(ellipse at 12% 18%,rgba(117,0,255,.23),transparent 34%),
+ radial-gradient(ellipse at 86% 30%,rgba(208,0,255,.13),transparent 32%),
+ radial-gradient(ellipse at 50% 100%,rgba(73,0,177,.2),transparent 42%),
+ linear-gradient(145deg,#05020c,#10051f 52%,#07020e)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.14;background-image:linear-gradient(rgba(175,90,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(175,90,255,.14) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+.container{width:min(1160px,92%);margin:auto}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(8,3,18,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:950;letter-spacing:2px;font-size:1.18rem}
+.brand-mark{width:39px;height:39px;border:1px solid #c45aff;border-radius:12px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,#a100ff,#4310a9);box-shadow:0 0 22px #8b20ff80;font-size:1.3rem}
+.brand span:last-child{color:#d9a2ff}
+.navlinks{display:flex;align-items:center;gap:27px;color:#d8cbe9;font-size:.92rem}
+.navlinks a:hover{color:#e8aaff}
+.nav-cta,.primary-btn{border:0;color:white;font-weight:800;cursor:pointer;background:linear-gradient(100deg,#7b20ff,#c000ff);box-shadow:0 0 24px #9b22ff66;transition:.25s}
+.nav-cta{padding:12px 18px;border-radius:10px}
+.nav-cta:hover,.primary-btn:hover{transform:translateY(-3px);box-shadow:0 0 32px #c000ff99}
+.hero{padding:82px 0 64px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#e5baff;border:1px solid #a638ff66;background:#6f1ac21c;padding:8px 13px;border-radius:30px;font-size:.78rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.pulse{width:8px;height:8px;background:#b95cff;border-radius:50%;box-shadow:0 0 12px #c15cff;animation:pulse 1.5s infinite}
+h1{font-size:clamp(2.8rem,6.1vw,5.4rem);line-height:.98;letter-spacing:-3px;margin:23px 0 18px;font-weight:950}
+.gradient-text{background:linear-gradient(95deg,#fff 10%,#dba4ff 48%,#a53cff 90%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero p{max-width:590px;color:#c9badb;font-size:1.08rem;line-height:1.75}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.primary-btn,.secondary-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:12px;font-weight:850}
+.secondary-btn{border:1px solid #a84cff66;background:#ffffff08;color:#f0dcff;transition:.25s}
+.secondary-btn:hover{border-color:#d18aff;background:#8d2bd622;transform:translateY(-3px)}
+.hero-stats{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
+.stat strong{display:block;font-size:1.25rem;color:#fff}.stat span{font-size:.78rem;color:#a998c2}
+.hero-art{min-height:390px;position:relative;display:grid;place-items:center}
+.orbit{position:absolute;width:min(390px,90%);aspect-ratio:1;border:1px solid #b13dff66;border-radius:50%;box-shadow:0 0 65px #8a21ff2b,inset 0 0 55px #8a21ff20;animation:rotate 24s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #b13dff55;border-radius:50%;inset:25px;transform:rotateX(65deg)}
+.orbit:after{inset:55px;transform:rotateY(65deg)}
+.core{width:220px;height:220px;border-radius:34px;display:grid;place-items:center;position:relative;transform:rotate(-8deg);background:linear-gradient(145deg,#39106d,#100521 62%);border:1px solid #d68aff;box-shadow:0 0 25px #a100ff99,0 0 90px #7900ff55,inset 0 0 35px #c14dff33;animation:float 4s ease-in-out infinite}
+.core-inner{transform:rotate(8deg);text-align:center}
+.wolf{font-size:5.8rem;filter:drop-shadow(0 0 18px #bf5bff)}
+.core-label{font-weight:1000;font-size:1.55rem;letter-spacing:3px;text-shadow:0 0 18px #bd4dff}
+.float-tag{position:absolute;padding:11px 15px;border:1px solid #b54dff88;background:#10051fe8;border-radius:12px;color:#e9caff;font-size:.82rem;font-weight:800;box-shadow:var(--shadow);animation:float 4s ease-in-out infinite}
+.tag-one{top:12%;left:0}.tag-two{right:-2%;top:31%;animation-delay:-1s}.tag-three{bottom:8%;left:9%;animation-delay:-2s}
+.section{padding:66px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 36px}
+.kicker{color:#c77bff;text-transform:uppercase;letter-spacing:2.5px;font-size:.75rem;font-weight:900}
+h2{font-size:clamp(2rem,4vw,3.1rem);margin:12px 0;color:#fff;letter-spacing:-1px}
+.section-head p{color:var(--muted);line-height:1.7;margin:0}
+.services{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.service{position:relative;overflow:hidden;min-height:164px;text-align:left;padding:20px 17px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#1a0b31dd,#0c0619);color:#fff;cursor:pointer;transition:.25s}
+.service:before{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#a100ff22;filter:blur(28px);right:-55px;top:-55px;transition:.3s}
+.service:hover,.service.selected{transform:translateY(-6px);border-color:#d16aff;box-shadow:0 12px 32px #8700ff33}
+.service.selected{background:linear-gradient(145deg,#35105c,#120821);outline:1px solid #c35bff}
+.service-icon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:#8b22d52b;border:1px solid #b14cff66;font-size:1.35rem;margin-bottom:15px}
+.service h3{font-size:.94rem;line-height:1.35;margin:0 0 7px}
+.service small{color:#a998bf;font-size:.74rem}
+.service .check{position:absolute;right:13px;top:13px;color:#d9a2ff;opacity:0;transform:scale(.5);transition:.2s}
+.service.selected .check{opacity:1;transform:scale(1)}
+.booking-wrap{display:grid;grid-template-columns:.78fr 1.22fr;gap:25px;align-items:stretch}
+.booking-info,.booking-form{border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#170a2bdf,#0d0619f5);box-shadow:var(--shadow)}
+.booking-info{padding:32px;position:relative;overflow:hidden}
+.booking-info:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#8e19ff24;filter:blur(45px);bottom:-120px;right:-80px}
+.booking-info h3{font-size:1.8rem;margin:0 0 12px}
+.booking-info>p{color:var(--muted);line-height:1.7}
+.info-line{display:flex;gap:13px;align-items:flex-start;margin:24px 0;color:#e7d9f5}
+.info-icon{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:#8d28e32b;display:grid;place-items:center}
+.info-line small{display:block;color:#a997bd;margin-top:4px}
+.notice{border:1px solid #26db8b44;background:#13a65b12;border-radius:12px;padding:13px;color:#b9f9d6;font-size:.82rem;line-height:1.55;margin-top:28px}
+.booking-form{padding:30px}
+.form-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:23px}
+.form-title h3{font-size:1.45rem;margin:0}
+.step{color:#d4a3ff;font-size:.78rem;font-weight:800;border:1px solid #a83dff66;border-radius:30px;padding:7px 10px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-size:.82rem;color:#e3d5f1;font-weight:750}
+input,select,textarea{width:100%;border:1px solid #68408b;background:#090413;color:#fff;border-radius:10px;padding:13px 14px;outline:none;transition:.2s}
+input::placeholder,textarea::placeholder{color:#76658a}
+input:focus,select:focus,textarea:focus{border-color:#c05aff;box-shadow:0 0 0 3px #9e37ff24}
+select{color-scheme:dark}
+textarea{min-height:105px;resize:vertical}
+.hint{font-size:.73rem;color:#9583aa;line-height:1.5}
+.form-bottom{display:flex;align-items:center;gap:15px;justify-content:space-between;margin-top:21px;flex-wrap:wrap}
+.submit-btn{width:100%;padding:16px 20px;border-radius:12px;font-size:1rem}
+.form-foot{font-size:.72rem;color:#9d8caf;line-height:1.5;margin:13px 0 0;text-align:center}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px}
+.trust-card{padding:20px;border:1px solid var(--line);border-radius:15px;background:#ffffff06;text-align:center}
+.trust-card strong{display:block;margin:7px 0;color:#f0dcff}.trust-card span{color:#a997bd;font-size:.8rem}
+.footer{border-top:1px solid var(--line);padding:28px 0;margin-top:55px;background:#06020d}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#9e8caf;font-size:.82rem}
+.footer strong{color:#e6c6ff;letter-spacing:2px}
+.toast{position:fixed;right:20px;bottom:20px;z-index:50;background:#17102a;border:1px solid #b74dff;border-radius:12px;padding:15px 18px;box-shadow:var(--shadow);max-width:340px;display:none}
+.toast.show{display:block;animation:pop .3s ease}
+@keyframes pulse{50%{opacity:.35;box-shadow:0 0 2px #c15cff}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.hero-grid,.booking-wrap{grid-template-columns:1fr}.hero-art{min-height:340px}.services{grid-template-columns:repeat(3,1fr)}.booking-info{order:2}}
+@media(max-width:600px){.nav{height:65px}.navlinks{display:none}.hero{padding:55px 0 35px}.hero-grid{gap:10px}h1{letter-spacing:-1.8px}.hero-art{min-height:290px}.core{width:175px;height:175px}.wolf{font-size:4.5rem}.core-label{font-size:1.2rem}.orbit{width:270px}.float-tag{font-size:.7rem;padding:8px 10px}.tag-two{right:0}.services{grid-template-columns:repeat(2,1fr);gap:10px}.service{min-height:150px;padding:15px 13px}.section{padding:48px 0}.booking-form,.booking-info{padding:21px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.trust{grid-template-columns:1fr}.hero-stats{gap:18px}.hero p{font-size:.98rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="#inicio" aria-label="POLAR MODS inicio"><span class="brand-mark">❄</span><span>POLAR <span>MODS</span></span></a>
+    <nav class="navlinks"><a href="#servicios">Servicios</a><a href="#reservar">Reservar</a><a href="#contacto">Contacto</a></nav>
+    <a class="nav-cta" href="#reservar">Reservar ahora ↗</a>
+  </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow"><i class="pulse"></i> Soluciones tecnológicas profesionales</div>
+      <h1>Tu tecnología.<br><span class="gradient-text">A otro nivel.</span></h1>
+      <p>En POLAR MODS convertimos los problemas tecnológicos en soluciones. Reserva tu servicio de forma rápida y cuéntanos qué necesitas: nuestro equipo se pondrá en contacto contigo por WhatsApp.</p>
+      <div class="hero-actions"><a class="primary-btn" href="#reservar">⚡ Reservar un servicio</a><a class="secondary-btn" href="#servicios">Explorar servicios ↓</a></div>
+      <div class="hero-stats">
+        <div class="stat"><strong>10+</strong><span>Servicios tecnológicos</span></div>
+        <div class="stat"><strong>100%</strong><span>Atención personalizada</span></div>
+        <div class="stat"><strong>POLAR</strong><span>Tu aliado en tecnología</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Emblema tecnológico de Polar Mods">
+      <div class="orbit"></div>
+      <div class="core"><div class="core-inner"><div class="wolf">🐻‍❄️</div><div class="core-label">POLAR MODS</div></div></div>
+      <div class="float-tag tag-one">✦ SOPORTE PRO</div><div class="float-tag tag-two">⌘ TECH LAB</div><div class="float-tag tag-three">❄ INNOVACIÓN</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="servicios">
+  <div class="container">
+    <div class="section-head"><div class="kicker">Elige tu siguiente mejora</div><h2>Servicios profesionales</h2><p>Soluciones para tus dispositivos, proyectos y redes. Selecciona una opción para añadirla a tu reservación.</p></div>
+    <div class="services" id="serviceGrid">
+      <button class="service" type="button" data-service="Formateo de teléfonos y computadores"><span class="check">✓</span><div class="service-icon">▣</div><h3>Formateo de teléfonos y computadores</h3><small>Equipos limpios y listos</small></button>
+      <button class="service" type="button" data-service="Instalación de Windows y Linux"><span class="check">✓</span><div class="service-icon">◈</div><h3>Instalación de Windows y Linux</h3><small>Sistemas operativos</small></button>
+      <button class="service" type="button" data-service="Mantenimiento de computadores y portátiles"><span class="check">✓</span><div class="service-icon">⚙</div><h3>Mantenimiento de computadores y portátiles</h3><small>Cuidado y rendimiento</small></button>
+      <button class="service" type="button" data-service="Soporte de ciberseguridad"><span class="check">✓</span><div class="service-icon">⬡</div><h3>Soporte de ciberseguridad</h3><small>Protección digital</small></button>
+      <button class="service" type="button" data-service="Desarrollo web"><span class="check">✓</span><div class="service-icon">⌘</div><h3>Desarrollo web</h3><small>Web para negocios y blogs</small></button>
+      <button class="service" type="button" data-service="Creación de videojuegos"><span class="check">✓</span><div class="service-icon">🎮</div><h3>Creación de videojuegos</h3><small>Ideas que cobran vida</small></button>
+      <button class="service" type="button" data-service="Soporte de servidores"><span class="check">✓</span><div class="service-icon">▤</div><h3>Soporte de servidores</h3><small>Asistencia técnica</small></button>
+      <button class="service" type="button" data-service="Seguridad Wi-Fi"><span class="check">✓</span><div class="service-icon">◉</div><h3>Seguridad Wi-Fi</h3><small>Redes más seguras</small></button>
+      <button class="service" type="button" data-service="Eliminación de malware"><span class="check">✓</span><div class="service-icon">⌁</div><h3>Eliminación de malware</h3><small>Revisión y limpieza</small></button>
+      <button class="service" type="button" data-service="Optimización de dispositivos"><span class="check">✓</span><div class="service-icon">➤</div><h3>Optimización de dispositivos</h3><small>Mejor experiencia de uso</small></button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reservar">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Da el primer paso</div><h2>Agenda tu servicio</h2><p>Completa tus datos y prepara tu solicitud. Al terminar, WhatsApp se abrirá con el mensaje listo para enviar a POLAR MODS.</p></div>
+  <div class="booking-wrap">
+   <aside class="booking-info" id="contacto">
+    <div class="kicker">POLAR MODS · TECH SUPPORT</div><h3>Estamos listos para ayudarte.</h3>
+    <p>Cuéntanos qué necesitas y coordinaremos contigo los detalles de la atención.</p>
+    <div class="info-line"><span class="info-icon">◉</span><div><strong>WhatsApp y llamadas</strong><small>+57 318 8683856</small></div></div>
+    <div class="info-line"><span class="info-icon">⌖</span><div><strong>Ubicación</strong><small>MZ U Casa 5 · Villa de Dios</small></div></div>
+    <div class="info-line"><span class="info-icon">◷</span><div><strong>Atención personalizada</strong><small>Coordinamos el horario contigo</small></div></div>
+    <div class="notice">✦ <strong>Importante:</strong> esta solicitud no confirma por sí sola una cita. POLAR MODS confirmará contigo la disponibilidad y los detalles por WhatsApp.</div>
+   </aside>
+   <form class="booking-form" id="bookingForm">
+    <div class="form-title"><h3>Nueva reservación</h3><span class="step">PASO 01 / 01</span></div>
+    <div class="form-grid">
+      <div class="field"><label for="name">Nombre completo *</label><input id="name" name="name" placeholder="¿Cómo te llamas?" autocomplete="name" required maxlength="80"></div>
+      <div class="field"><label for="phone">Tu número de contacto *</label><input id="phone" name="phone" type="tel" placeholder="Ej. 300 123 4567" autocomplete="tel" required maxlength="25"></div>
+      <div class="field full"><label for="service">Servicio que necesitas *</label><select id="service" name="service" required><option value="">Selecciona un servicio</option>
+        <option>Formateo de teléfonos y computadores</option><option>Instalación de Windows y Linux</option><option>Mantenimiento de computadores y portátiles</option><option>Soporte de ciberseguridad</option><option>Desarrollo web</option><option>Creación de videojuegos</option><option>Soporte de servidores</option><option>Seguridad Wi-Fi</option><option>Eliminación de malware</option><option>Optimización de dispositivos</option><option>Otro / Asesoría</option>
+      </select></div>
+      <div class="field"><label for="device">Dispositivo o equipo</label><input id="device" name="device" placeholder="Ej. Portátil HP, celular..."></div>
+      <div class="field"><label for="date">Fecha preferida *</label><input id="date" name="date" type="date" required></div>
+      <div class="field"><label for="time">Hora preferida *</label><select id="time" name="time" required><option value="">Selecciona una hora</option><option>08:00 a. m.</option><option>09:00 a. m.</option><option>10:00 a. m.</option><option>11:00 a. m.</option><option>12:00 p. m.</option><option>01:00 p. m.</option><option>02:00 p. m.</option><option>03:00 p. m.</option><option>04:00 p. m.</option><option>05:00 p. m.</option><option>06:00 p. m.</option></select></div>
+      <div class="field"><label for="mode">Modalidad preferida</label><select id="mode" name="mode"><option>Por coordinar</option><option>Presencial</option><option>Remota (si el servicio lo permite)</option></select></div>
+      <div class="field full"><label for="details">Cuéntanos un poco más (opcional)</label><textarea id="details" name="details" maxlength="700" placeholder="Describe el problema, lo que necesitas o cualquier detalle importante..."></textarea><span class="hint">No incluyas contraseñas ni información privada en este formulario.</span></div>
+    </div>
+    <div class="form-bottom"><button class="primary-btn submit-btn" type="submit">✓ Terminar reservación y enviar por WhatsApp</button></div>
+    <p class="form-foot">Al continuar, se abrirá WhatsApp con tu solicitud preparada. Por seguridad y funcionamiento de WhatsApp, tendrás que pulsar <strong>Enviar</strong> en esa aplicación para completar el envío.</p>
+   </form>
+  </div>
+  <div class="trust">
+   <div class="trust-card"><div>⚡</div><strong>Proceso sencillo</strong><span>Solicita tu servicio en pocos pasos.</span></div>
+   <div class="trust-card"><div>✦</div><strong>Atención directa</strong><span>Tu solicitud llega al WhatsApp de POLAR MODS.</span></div>
+   <div class="trust-card"><div>⌖</div><strong>Horario coordinado</strong><span>Confirmamos contigo la disponibilidad.</span></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="container footer-inner"><div><strong>❄ POLAR MODS</strong><br><span>Tu aliado en tecnología.</span></div><div>Soluciones tecnológicas a tu alcance · © <span id="year"></span> POLAR MODS</div><a href="https://wa.me/573188683856" target="_blank" rel="noopener">WhatsApp ↗</a></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+  const form = document.getElementById('bookingForm');
+  const serviceSelect = document.getElementById('service');
+  const cards = [...document.querySelectorAll('.service')];
+  const dateInput = document.getElementById('date');
+  const toast = document.getElementById('toast');
+  const today = new Date();
+  const localToday = new Date(today.getTime() - today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  dateInput.min = localToday;
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function notify(message) {
+    toast.textContent = message;
+    toast.classList.add('show');
+    clearTimeout(notify.timer);
+    notify.timer = setTimeout(() => toast.classList.remove('show'), 3500);
+  }
+  cards.forEach(card => card.addEventListener('click', () => {
+    const value = card.dataset.service;
+    serviceSelect.value = value;
+    cards.forEach(item => item.classList.toggle('selected', item === card));
+    document.getElementById('reservar').scrollIntoView({behavior:'smooth', block:'start'});
+    notify('Servicio seleccionado: ' + value);
+  }));
+  serviceSelect.addEventListener('change', () => {
+    cards.forEach(card => card.classList.toggle('selected', card.dataset.service === serviceSelect.value));
+  });
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+
+    const data = new FormData(form);
+    const name = String(data.get('name') || '').trim();
+    const phone = String(data.get('phone') || '').trim();
+    const service = String(data.get('service') || '').trim();
+    const device = String(data.get('device') || '').trim();
+    const date = String(data.get('date') || '');
+    const time = String(data.get('time') || '');
+    const mode = String(data.get('mode') || '');
+    const details = String(data.get('details') || '').trim();
+
+    const message = [
+      '❄️ *NUEVA SOLICITUD DE RESERVACIÓN - POLAR MODS*',
+      '',
+      '👤 *Nombre:* ' + name,
+      '📱 *Contacto del cliente:* ' + phone,
+      '🛠️ *Servicio:* ' + service,
+      '💻 *Dispositivo/equipo:* ' + (device || 'No especificado'),
+      '📅 *Fecha preferida:* ' + date,
+      '🕒 *Hora preferida:* ' + time,
+      '📍 *Modalidad:* ' + mode,
+      '',
+      '📝 *Detalles:* ' + (details || 'Sin detalles adicionales'),
+      '',
+      'Hola, deseo solicitar este servicio. Por favor, confirmen disponibilidad y condiciones. ¡Gracias!'
+    ].join('\n');
+
+    const whatsappURL = 'https://wa.me/573188683856?text=' + encodeURIComponent(message);
+    const opened = window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+    if (!opened) {
+      notify('Tu navegador bloqueó la ventana. Usa el enlace de WhatsApp del pie de página o permite las ventanas emergentes.');
+    } else {
+      notify('Solicitud preparada. Pulsa “Enviar” en WhatsApp para completarla.');
+    }
+  });
+})();
+</script>
+</body>
+</html>
