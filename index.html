@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090414">
+<meta name="theme-color" content="#0b0712">
 <meta name="description" content="Reserva servicios tecnológicos profesionales con POLAR MODS. Formateo, sistemas operativos, mantenimiento, ciberseguridad, desarrollo y más.">
 <title>POLAR MODS | Reservar servicio tecnológico</title>
 <style>
@@ -114,6 +114,97 @@ textarea{min-height:105px;resize:vertical}
 @media(max-width:900px){.hero-grid,.booking-wrap{grid-template-columns:1fr}.hero-art{min-height:340px}.services{grid-template-columns:repeat(3,1fr)}.booking-info{order:2}}
 @media(max-width:600px){.nav{height:65px}.navlinks{display:none}.hero{padding:55px 0 35px}.hero-grid{gap:10px}h1{letter-spacing:-1.8px}.hero-art{min-height:290px}.core{width:175px;height:175px}.wolf{font-size:4.5rem}.core-label{font-size:1.2rem}.orbit{width:270px}.float-tag{font-size:.7rem;padding:8px 10px}.tag-two{right:0}.services{grid-template-columns:repeat(2,1fr);gap:10px}.service{min-height:150px;padding:15px 13px}.section{padding:48px 0}.booking-form,.booking-info{padding:21px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.trust{grid-template-columns:1fr}.hero-stats{gap:18px}.hero p{font-size:.98rem}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Corporate visual refresh */
+:root{
+  --bg:#0b0712;--panel:#15101d;--panel2:#1c1528;--purple:#d8b4fe;--violet:#c084fc;
+  --pink:#ead6ff;--cyan:#c7b8ff;--white:#f8f4ff;--muted:#b7abc8;--line:rgba(210,174,246,.26);
+  --green:#58d4a7;--shadow:0 16px 38px rgba(0,0,0,.28)
+}
+body{background:var(--bg);color:#f3edf9;font-family:Aptos,"Trebuchet MS",sans-serif}
+body:before{background:radial-gradient(ellipse at 82% 8%,rgba(104,45,158,.18),transparent 34%),linear-gradient(130deg,#0b0712,#100b19 55%,#0b0914)}
+body:after{opacity:.17;background-image:linear-gradient(rgba(190,148,229,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(190,148,229,.07) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+.topbar{background:rgba(13,9,20,.91);border-bottom:1px solid rgba(195,153,239,.16);backdrop-filter:blur(16px)}
+.nav{height:72px}
+.brand{color:#f8f4ff;letter-spacing:1.2px}
+.brand-mark{border:0;border-radius:10px;background:linear-gradient(145deg,#d0a4f6,#a66cda);box-shadow:0 5px 18px rgba(190,138,237,.32);color:#29143b}
+.brand span:last-child{color:#a452f5}
+.navlinks{color:#c6bbd2}
+.navlinks a{transition:color .2s ease}
+.navlinks a:hover{color:#d8b3ff}
+.nav-cta,.primary-btn{color:#281638;background:linear-gradient(110deg,#c084fc,#d8b4fe);box-shadow:0 8px 20px rgba(177,117,226,.25);transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}
+.nav-cta{border-radius:8px}
+.nav-cta:hover,.primary-btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(192,132,252,.38);filter:brightness(1.06)}
+.hero{padding:82px 0 74px;background:linear-gradient(115deg,#261735 0%,#3b2552 58%,#39305f 100%);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,transparent 58%,rgba(183,125,236,.08) 58%,transparent 78%),linear-gradient(25deg,transparent 64%,rgba(255,255,255,.025) 64%,transparent 86%)}
+.hero-grid{position:relative;z-index:1;gap:40px}
+.eyebrow{color:#f0e2ff;border-color:rgba(222,194,249,.42);background:rgba(200,158,240,.14);border-radius:6px;letter-spacing:1.1px}
+.pulse{background:#c084fc;box-shadow:0 0 12px rgba(192,132,252,.7)}
+h1{font-size:clamp(2.8rem,6.1vw,5.1rem);letter-spacing:0;line-height:1.02}
+.gradient-text{background:linear-gradient(95deg,#fff 8%,#dfbaff 70%,#b67cf0);background-clip:text;-webkit-background-clip:text}
+.hero p{color:#d1c7dc;line-height:1.8}
+.hero-actions{margin-top:28px}
+.primary-btn,.secondary-btn{border-radius:8px}
+.secondary-btn{border-color:rgba(205,174,231,.32);background:rgba(255,255,255,.045);color:#f0e6fa}
+.secondary-btn:hover{border-color:#c084fc;background:rgba(165,85,247,.12)}
+.hero-stats{gap:30px}
+.stat strong{font-size:1.18rem}
+.stat span{color:#b6a9c8}
+.hero-art{min-height:380px}
+.orbit{width:min(360px,88%);border-color:rgba(203,158,245,.34);box-shadow:0 0 55px rgba(151,79,207,.14),inset 0 0 40px rgba(151,79,207,.08);animation:rotate 42s linear infinite}
+.orbit:before,.orbit:after{border-color:rgba(203,158,245,.23)}
+.core{width:205px;height:205px;border-radius:28px;background:linear-gradient(145deg,#754a99,#281a39 70%);border:1px solid rgba(224,198,249,.64);box-shadow:0 18px 55px rgba(4,2,9,.4),inset 0 0 30px rgba(202,157,241,.2)}
+.wolf{filter:drop-shadow(0 5px 12px rgba(177,111,225,.32))}
+.core-label{letter-spacing:2px;text-shadow:none}
+.float-tag{border:1px solid rgba(203,158,245,.3);background:rgba(25,15,37,.96);border-radius:7px;color:#e8d9f6;box-shadow:0 10px 24px rgba(4,2,9,.3);animation-duration:5.5s}
+.section{padding:76px 0}
+.section-head{margin-bottom:38px}
+.kicker{color:#c084fc;letter-spacing:1.8px}
+h2{color:#f5effb;letter-spacing:0}
+.section-head p{color:#b6a9c8}
+.services{gap:14px}
+.service{min-height:172px;padding:20px 17px;border:1px solid rgba(195,153,239,.18);border-radius:9px;background:linear-gradient(145deg,#17111f,#120d19);color:#f1eafa;box-shadow:0 8px 20px rgba(0,0,0,.14);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;animation:rise-in .55s both}
+.service:nth-child(2){animation-delay:.06s}.service:nth-child(3){animation-delay:.12s}.service:nth-child(4){animation-delay:.18s}.service:nth-child(5){animation-delay:.24s}.service:nth-child(6){animation-delay:.3s}.service:nth-child(7){animation-delay:.36s}.service:nth-child(8){animation-delay:.42s}
+.service:before{background:rgba(168,85,247,.13);filter:blur(34px)}
+.service:hover,.service.selected{transform:translateY(-4px);border-color:#d8b4fe;box-shadow:0 12px 28px rgba(176,117,224,.26)}
+.service.selected{background:linear-gradient(145deg,#382448,#20152c);outline:1px solid rgba(216,180,254,.72)}
+.service-icon{width:41px;height:41px;border-radius:9px;background:rgba(192,132,252,.2);border:1px solid rgba(216,180,254,.38);color:#ead6ff}
+.service small{color:#b3a5c4}
+.service .check{color:#d4a7fa}
+.booking-wrap{gap:22px}
+.booking-info,.booking-form{border:1px solid rgba(195,153,239,.18);border-radius:10px;background:linear-gradient(145deg,#17111f,#120d19);box-shadow:0 14px 34px rgba(0,0,0,.2);animation:rise-in .65s both}
+.booking-info{padding:32px}
+.booking-info:after{background:rgba(168,85,247,.12);filter:blur(50px)}
+.booking-info h3,.form-title h3{color:#f3ebfb}
+.booking-info>p{color:#b6a9c8}
+.info-line{color:#e7ddef}
+.info-icon{border-radius:9px;background:rgba(192,132,252,.2);color:#ead6ff}
+.info-line small{color:#b3a5c4}
+.notice{border:1px solid rgba(88,212,167,.28);background:rgba(37,131,99,.12);border-radius:8px;color:#b8efd9}
+.booking-form{padding:30px}
+.step{color:#ead6ff;border-color:rgba(216,180,254,.38);border-radius:6px;background:rgba(192,132,252,.15)}
+label{color:#e1d6eb}
+input,select,textarea{border:1px solid #443751;background:#100b17;color:#f4edf9;border-radius:7px;padding:13px 14px;transition:border-color .2s ease,box-shadow .2s ease,background .2s ease}
+input::placeholder,textarea::placeholder{color:#8f829e}
+input:focus,select:focus,textarea:focus{border-color:#c084fc;box-shadow:0 0 0 3px rgba(192,132,252,.2);background:#130d1c}
+select{color-scheme:dark}
+.hint,.form-foot{color:#aa9db9}
+.submit-btn{padding:15px 20px;border-radius:8px}
+.trust{gap:14px;margin-top:24px}
+.trust-card{padding:19px;border:1px solid rgba(195,153,239,.16);border-radius:9px;background:#15101d;text-align:left;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.trust-card>div{color:#c084fc}
+.trust-card strong{color:#eee5f7}
+.trust-card span{color:#b3a5c4}
+.footer{border-top:1px solid rgba(195,153,239,.15);padding:27px 0;margin-top:42px;background:#08060d}
+.footer-inner{color:#b6a9c8}
+.footer strong{color:#f1e8fa;letter-spacing:1.5px}
+.footer a{color:#d0a6f5;transition:color .2s ease}
+.footer a:hover{color:#fff}
+.toast{background:#1b1325;border:1px solid rgba(192,132,252,.45);border-radius:9px;color:#f3ebfb;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+@keyframes rise-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.hero{padding:68px 0 58px}.hero-art{min-height:330px}.section{padding:64px 0}}
+@media(max-width:600px){.nav{height:64px}.hero{padding:52px 0 38px}.hero-art{min-height:280px}.orbit{width:250px}.core{width:165px;height:165px}.wolf{font-size:4.2rem}.core-label{font-size:1.05rem}.float-tag{font-size:.68rem}.section{padding:50px 0}.booking-info,.booking-form{padding:21px}.trust-card{text-align:left}.footer{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){.service,.booking-info,.booking-form,.orbit,.core,.float-tag,.pulse{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
